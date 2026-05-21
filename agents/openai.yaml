@@ -1,7 +1,7 @@
 interface:
   display_name: "策略说明图生成器"
-  short_description: "将量化策略代码转换为含参数说明的HTML策略图。"
-  default_prompt: "Use $strategy-explainer-flowchart to turn my quantitative strategy code into a human-readable HTML strategy explanation chart with parameter tuning guidance."
+  short_description: "将量化策略代码转换为含参数、调参、未来数据和回测准确度审查的HTML策略图。"
+  default_prompt: "Use $strategy-explainer-flowchart to turn my quantitative strategy code into a human-readable HTML strategy explanation chart with parameter tuning guidance, future-data review, and backtest accuracy review."
 
 policy:
   allow_implicit_invocation: true
